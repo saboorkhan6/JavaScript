@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+
+.top-bar {
+    text-align: right;
+    padding: 16px;
+}
+
+.top-bar button {
+    background-color: teal;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.top-bar button:hover {
+    background-color: rgb(1, 80, 80);
+}
+
+
+#root {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px;
+}
+
+
+.card {
+    width: 260px;
+    background-color: teal;
+    border: 2px solid rgb(136, 209, 245);
+    border-radius: 8px;
+    padding: 16px;
+    margin: 4px;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.card-name {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+}
+
+.card-salary {
+    background-color: #f97316;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 999px;
+}
+
+.hobbies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.hobby-tag {
+    background-color: rgb(87, 197, 87);
+    color: rgb(0, 88, 0);
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 999px;
+}

@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <title>Employee Management System</title>
+        <link rel="stylesheet" href="style.css"/>
+    </head>
+    <body>
+        <header class="header">
+            <h1 class="logo">Customer Management</h1>
+            <span id="totalcount" class="total-count"></span>
+        </header>
+        <section class="controls">
+            <button onclick="showform('form-add')">Add customer</button>
+            <button onclick="showform('form-update')">Update customer</button>
+            <button onclick="showform('form-delete')">Delete customer</button>
+            <button onclick="showexperience()">Experience</button>
+            <button onclick="showzip()">Zip code</button>
+            <button onclick="showtotal()">Total customers</button>
+        </section>
+
+        <div id="form-add" class="form-box hidden">
+            <h2>Add customer</h2>
+            <div class="form-group">
+                <label>Name</label>
+                <input type="tex" id="add-name" placeholder="full name">
+            </div>
+            <div class="form-row">
+                <div class="form"></div>
+            </div>
+        </div>
+
+        <script src="manage.js"></script>
+    </body>
+</html>

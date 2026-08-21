@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <title>The Sky School</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+
+<body id="bodyy">
+
+
+<div id="auth-page">
+    <div class="container">
+        <div class="forms" id="forms">
+
+            <div class="form login">
+                <span class="title">Login</span>
+                <div class="input-field">
+                    <input type="email" id="login-email" placeholder="Enter your email" required />
+                    <i class="fa-regular fa-envelope"></i>
+                </div>
+                <div class="input-field">
+                    <input type="password" id="login-password" placeholder="Enter your password" required />
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+                <div class="error-msg" id="login-error"></div>
+                <div class="input-field button">
+                    <input type="button" value="Login" onclick="handleLogin()" />
+                </div>
+                <div class="login-signup">
+                    <span class="text">Don't have an account?
+                        <a href="#" class="text signup-link" id="go-signup">Register Now</a>
+                    </span>
+                </div>
+            </div>
+
+            
+            <div class="form signup">
+                <span class="title">Registration</span>
+                <div class="input-field">
+                    <input type="text" id="reg-name" placeholder="Enter your name" required />
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <div class="input-field">
+                    <input type="email" id="reg-email" placeholder="Enter your email" required />
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="input-field">
+                    <input type="password" id="reg-password" placeholder="Password" required />
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+                <div class="input-field">
+                    <input type="password" id="reg-confirm" placeholder="Confirm password" required />
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+                <div class="checkbox-text">
+                    <div class="checkbox-content">
+                        <input type="checkbox" id="termCon" />
+                        <label for="termCon" class="text">I agree to all terms and conditions</label>
+                    </div>
+                </div>
+                <div class="error-msg" id="reg-error"></div>
+                <div class="success-msg" id="reg-success"></div>
+                <div class="input-field button">
+                    <input type="button" value="Register" onclick="handleRegister()" />
+                </div>
+                <div class="login-signup">
+                    <span class="text">Already have an account?
+                        <a href="#" class="text login-link" id="go-login">Login</a>
+                    </span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<div id="school-page">
+
+    <div id="logout-bar">
+        <span id="welcome-user">Welcome!</span>
+        <button onclick="handleLogout()"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+    </div>
+    <button id="theme-change" onclick="changetheme()" title="Change Dark/Light Mode">
+        <i class="fa-solid fa-moon" id="theme-icon"></i>
+    </button>
+
+    <header>
+        <div class="logo">
+            <img src="https://png.pngtree.com/png-clipart/20211017/original/pngtree-school-logo-png-image_6851480.png"/>
+        </div>
+        <div id="name">
+            <div class="school-name">The Sky School</div>
+            <div class="school-address">Lal Bazaar, Srinagar, Kashmir</div>
+        </div>
+        <div id="header-links">
+            <div class="call-link"><i class="fa-solid fa-phone"></i> Call Us | 9796xxxxxx</div>
+            <div class="emaillink"><i class="fa-solid fa-envelope"></i> Email: theskyschool@gmail.com</div>
+        </div>
+    </header>
+
+    <div id="header2">
+        <button id="bar" onclick="showingmenu()">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <div class="bar-links" id="bar-links">
+            <div>Home</div>
+            <div>About</div>
+            <div>Media</div>
+            <div>Gallery</div>
+            <div>Downloads</div>
+            <div>Contacts</div>
+        </div>
+    </div>
+
+    <div id="main">
+        <div class="img-school">
+            <img src="https://images.unsplash.com/photo-1592066575517-58df903152f2?fm=jpg&q=60&w=3000&auto=format&fit=crop"/>
+        </div>
+        <div class="box-wrap">
+            <div class="img-boxe1">
+                <div class="img-b">
+                    <i class="fa-solid fa-chalkboard-user"></i>
+                    <h>Interactive Classes</h>
+                    <p>Interactive Learning Has Evolved Out Of The Hyper-Growth In The Use Of Digital Technology And Virtual Communication</p>
+                </div>
+                <div class="img-b">
+                    <i class="fa-solid fa-flask"></i>
+                    <h>Laboratories</h>
+                    <p>Well Equipped Laboratories, Safe Methods Of Teaching Used While Dealing With Chemicals To Ensure Safety</p>
+                </div>
+            </div>
+            <div class="img-boxe2">
+                <div class="img-b">
+                    <i class="fa-solid fa-book"></i>
+                    <h>Library</h>
+                    <p>Well Developed Library Consisting Of Advanced Study Materials. Helps Students Gain Knowledge In Different Fields Of Interest.</p>
+                </div>
+                <div class="img-b">
+                    <i class="fa-solid fa-bus"></i>
+                    <h>Transport</h>
+                    <p>Transport Facility Is Provided To Every Student To Ensure Safety And Convenience To All Parents And Students.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="welcome">
+        <h>Welcome To The Sky School</h>
+        <p>The Sky School established in 1992 is an English medium Co-educational Institute affiliated to J&K Board of School Education operating under the aegis of ABC Memorial Charitable Trust. We promote a comprehensive course of general education and a sound foundation for diversified vocational courses to cultivate social, moral and spiritual values in our students.</p>
+        <button>Read More</button>
+    </section>
+
+    <section id="message">
+        <div class="c-message">
+            <h>Chairperson's Message</h>
+            <p>At Sky School we provide a learning environment that inspires and motivates children, and encourages them to explore limitless possibilities in their quest for knowledge. Since inception, our goal is to aim at all round personality development of our students, complemented by state-of-the-art infrastructure through curricular and extracurricular activities.</p>
+            <button>Read More</button>
+        </div>
+        <div class="p-message">
+            <h>Principal's Message</h>
+            <p>As principal, I feel honoured to be part of an educational setup where every participant is a learner and every day is an opportunity to discover. We at Sky are committed to improve the educational process with student-oriented achievement. We nurture our children with love and care in a positive learning environment.</p>
+            <button>Read More</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="who">
+            <h>Who We Are</h>
+            <p>Sky provides its pupils a comprehensive course of general education and a sound foundation for diversified vocational courses.</p>
+        </div>
+        <div class="contact">
+            <h>Contact Us</h>
+            <ul>
+                <li>9796xxxxxx</li>
+                <li>Do You Have A Question?</li>
+                <li>sky@school.com</li>
+                <li>principal@skyschool.com</li>
+                <li>chairperson@skyschool.com</li>
+            </ul>
+        </div>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
